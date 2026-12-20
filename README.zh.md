@@ -58,10 +58,14 @@ dsh plugin --profile web add 'github:Tests4gptplay/dsh-codex-native#v0.2.5'
 
 [详细安装配置](https://github.com/Tests4gptplay/dsh-codex-native/blob/main/docs/INSTALL.md) · [配置与工程记录](https://github.com/Tests4gptplay/dsh-codex-native/tree/main/docs) · [源码与问题反馈](https://github.com/Tests4gptplay/dsh-codex-native)
 
-本项目为社区集成；DeepSeek Harness 由 DeepSeek 开发，Codex 由 OpenAI 开发。原项目及图标署名保留于 [LICENSE](LICENSE)、[项目来源说明](https://github.com/Tests4gptplay/dsh-codex-native/blob/72b092f364c913722e2013de43878d22b35fc741/README.zh.md#许可与来源)及随包的 Lobe Icons 许可文件。参考周期日期采用 codex-reset.com 公告。
+本项目为社区集成；DeepSeek Harness 由 DeepSeek 开发，Codex 由 OpenAI 开发。原项目及图标署名保留于 [上游 MIT 许可](LICENSE-UPSTREAM-MIT)、[项目来源说明](https://github.com/Tests4gptplay/dsh-codex-native/blob/72b092f364c913722e2013de43878d22b35fc741/README.zh.md#许可与来源)及随包的 Lobe Icons 许可文件。参考周期日期采用 codex-reset.com 公告。
 
 [支持项目](https://github.com/Tests4gptplay/dsh-codex-native/blob/main/SPONSOR.md)
 
 ## 随包修复 skill
 
 [Windows Computer Use recovery](skills/windows-computer-use-recovery/SKILL.md). AI entry: `codex_computer_use_recovery(action="guide")`.
+
+## 许可证
+
+本项目自有且有权换证的部分采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。第三方内容保留原许可；先前按 MIT 发布的版本仍按原许可使用。 上游基线及沿用代码仍采用 [MIT](LICENSE-UPSTREAM-MIT)。

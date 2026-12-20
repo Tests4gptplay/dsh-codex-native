@@ -58,7 +58,7 @@ Approval prompts do not bypass the sandbox. Windows helper maintenance is Window
 
 [Detailed setup](https://github.com/Tests4gptplay/dsh-codex-native/blob/main/docs/INSTALL.md) · [Configuration and engineering records](https://github.com/Tests4gptplay/dsh-codex-native/tree/main/docs) · [Source and issue reports](https://github.com/Tests4gptplay/dsh-codex-native)
 
-Community integration; DeepSeek Harness is developed by DeepSeek and Codex by OpenAI. Original project and artwork attribution are retained in [LICENSE](LICENSE), [project credits](https://github.com/Tests4gptplay/dsh-codex-native/blob/72b092f364c913722e2013de43878d22b35fc741/README.md#license-and-attribution), and the bundled Lobe Icons license. Reference-period dates use codex-reset.com announcements.
+Community integration; DeepSeek Harness is developed by DeepSeek and Codex by OpenAI. Original project and artwork attribution are retained in the [upstream MIT license](LICENSE-UPSTREAM-MIT), [project credits](https://github.com/Tests4gptplay/dsh-codex-native/blob/72b092f364c913722e2013de43878d22b35fc741/README.md#license-and-attribution), and the bundled Lobe Icons license. Reference-period dates use codex-reset.com announcements.
 
 ## 支持项目 / Support
 
@@ -67,3 +67,7 @@ Community integration; DeepSeek Harness is developed by DeepSeek and Codex by Op
 ## Bundled recovery skill
 
 [Windows Computer Use recovery](skills/windows-computer-use-recovery/SKILL.md). AI entry: `codex_computer_use_recovery(action="guide")`.
+
+## License
+
+The project's own work, where it has the right to relicense, is available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Third-party material keeps its original license, and prior MIT releases retain their original terms. The imported baseline and reused upstream code remain [MIT](LICENSE-UPSTREAM-MIT).
