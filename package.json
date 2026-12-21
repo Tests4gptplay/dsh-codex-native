@@ -34,7 +34,6 @@
     "README.md",
     "README.zh.md",
     "LICENSE",
-    "LICENSE-UPSTREAM-MIT",
     "locale/*.json",
     "assets/chatgpt-auth.png",
     "assets/LOBE-ICONS-LICENSE.txt",
@@ -68,7 +67,7 @@
     "llm",
     "plugin"
   ],
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "publishConfig": {
     "access": "public",
     "provenance": true,
